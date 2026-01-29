@@ -1,0 +1,239 @@
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+}
+
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    padding: 24px;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+    background: linear-gradient(135deg, #eafaf1, #f6fffb);
+    color: #2c3e50;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 32px;
+    color: #1e8449;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: #27ae60;
+    border-bottom: 2px solid #d5f5e3;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #1e8449;
+}
+
+p {
+    color: #555;
+}
+
+b {
+    color: #27ae60;
+}
+
+/* ===== MAIN CONTAINERS ===== */
+#login-view,
+#app-view,
+#delete-view {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    margin: 40px auto;
+}
+
+#login-view,
+#delete-view {
+    max-width: 450px;
+}
+
+#app-view {
+    max-width: 1100px;
+}
+
+/* ===== LOGIN / SIGNUP TOGGLE (FIXED VISIBILITY) ===== */
+#form-toggle {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.toggle-btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #2ecc71;
+    background: #ecfdf5;
+    color: #1e8449;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.toggle-btn:hover {
+    background: #dff5ea;
+}
+
+.toggle-btn.active {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: #ffffff;
+    border-color: #27ae60;
+}
+
+/* ===== FORMS ===== */
+#login-form,
+#signup-form,
+#expense-form {
+    background: #f8fdfb;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+label {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+    color: #1e8449;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 1px solid #cceee0;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2ecc71;
+    box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.25);
+}
+
+/* ===== BUTTONS ===== */
+button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    color: white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(39, 174, 96, 0.3);
+}
+
+/* ===== SPECIAL ACTION BUTTONS ===== */
+#logout-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    margin-top: 0;
+}
+
+#go-delete-btn {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    margin-top: 0;
+    margin-left: 10px;
+}
+
+#delete-account-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+#cancel-delete-btn {
+    background: #95a5a6;
+}
+
+/* ===== APP LAYOUT ===== */
+#main-content {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+#left-section,
+#right-section {
+    flex: 1;
+}
+
+#right-section {
+    border-left: 1px solid #dff5ea;
+    padding-left: 40px;
+}
+
+/* ===== EXPENSE LIST ===== */
+#expense-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#expense-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    margin-bottom: 14px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #ecfdf5, #f6fffb);
+    border: 1px solid #cceee0;
+    transition: all 0.25s ease;
+}
+
+#expense-list li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(39, 174, 96, 0.25);
+}
+
+#expense-list button {
+    margin: 0;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 8px;
+    background: #e74c3c;
+}
+
+#expense-list button:hover {
+    background: #c0392b;
+}
+
+/* ===== DELETE VIEW ===== */
+#delete-account-container {
+    background: #f8fdfb;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #cceee0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    #main-content {
+        flex-direction: column;
+    }
+
+    #right-section {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid #dff5ea;
+        padding-top: 30px;
+    }
+}
